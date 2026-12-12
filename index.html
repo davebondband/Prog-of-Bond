@@ -168,9 +168,13 @@
       <span style="color: #007aff; font-size: 0.8rem;">▼</span>
     </summary>
     <div style="padding: 0 16px 16px 16px; font-size: 0.85rem; color: #ccc; line-height: 1.5; border-top: 1px solid #2a2a2a;">
-      <p style="margin: 12px 0 8px 0;"><strong>Prog of Bond</strong> is an original rock project.</p>
-      <p style="margin: 0 0 8px 0;">Every track is written, arranged, and produced by Dave Bond.</p>
-      <p style="margin: 0;"><em>Tip: Click any track to start listening, or let them play through continuously using the built-in player chain.</em></p>
+      <p style="margin: 12px 0 8px 0;"><strong>Prog of Bond</strong> is an original rock project written, arranged, and produced by Dave Bond.</p>
+      <p style="margin: 0 0 8px 0;">I fear the Everlasting - An old man's anxiety of the afterlife</p>
+      <p style="margin: 0 0 8px 0;">Frog Rendezvous - A cautionary tale about falling for charisma over character</p>
+      <p style="margin: 0 0 8px 0;">Where are you Peter? - Waiting 20 years for your musical muse</p>
+      <p style="margin: 0 0 8px 0;">Angel with one Wing - Fear of rejection from the one you are not sure you even love</p>
+      <p style="margin: 0 0 8px 0;">Real - Looking out there for something your mind can hold on to</p>
+      <p style="margin: 0 0 8px 0;">Quarantine - Dreaming of an escape from the the COVID-19 pandemic</p>
     </div>
   </details>
   <!-- Track 1 Card -->
@@ -344,21 +348,7 @@
     });
   });
 
-  // Sticky bar play/pause toggle functionality
-  stickyPlayBtn.addEventListener('click', () => {
-    if (activePlayerIndex !== null) {
-      const activePlayer = players[activePlayerIndex];
-      if (activePlayer.playing) {
-        activePlayer.pause();
-      } else {
-        activePlayer.play();
-      }
-    } else {
-      // If nothing selected yet, default to playing Track 1
-      players[0].play();
-      players[0].element.closest('.player-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  });
+  
 </script>
 
 </body>
